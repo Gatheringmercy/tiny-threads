@@ -1,21 +1,21 @@
 # CJ sync report
 
-- Run: 2026-11-28T14:39:43.139Z (live write)
+- Run: 2026-11-29T14:39:52.855Z (live write)
 - Keywords: baby onesie, baby romper, baby sleeper, baby blanket, baby dress, baby hat, baby shoes, baby gift set
-- Added: 10 (cap: 10) — Skipped: 50 — Already in file: 68
+- Added: 10 (cap: 10) — Skipped: 59 — Already in file: 78
 
 ## Added
 
-- **Bean Bag Floor Sofa Bed, Contemporary Plush Wide Folding Floor Mattress, Foam Filling Wall Couch Sleeper, Cream White** — SKU `CJ-2009649647394525186`, cost $183.59, suggested retail $275.39, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/17679168/7eb57404-f826-461e-9a85-9960355e9709.jpg
-- **Bean Bag Floor Sofa Bed, Contemporary Plush Wide Folding Floor Mattress, Foam Filling Wall Couch Sleeper, Light Gray** — SKU `CJ-2003355573292019714`, cost $120.31, suggested retail $180.47, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/17664480/4df3aac8-4796-4978-8232-d8f7b82687d3.jpg
-- **Curved Boneless Sofa Compression Modular 110'' Sectional White High-Density Couches Sleeper For Living Room Bedroom Apartment Lounge Chenille** — SKU `CJ-2041367385172582401`, cost $351.42, suggested retail $527.13, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/17755200/6112da2a-040a-4521-be60-b5d40720fcbf.jpg
-- **Bean Bag Floor Sofa Bed, Contemporary Plush Wide Folding Floor Mattress, Foam Filling Wall Couch Sleeper, Cream White** — SKU `CJ-2003355534519873537`, cost $120.31, suggested retail $180.47, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/17664480/56837c17-653b-4b98-b311-d4022cab325a.jpg
-- **Curved Boneless Sofa Compression Modular 110'' Sectional Green High-Density Couches Sleeper For Living Room Bedroom Apartment Lounge Chenille** — SKU `CJ-2041368662228258817`, cost $377.42, suggested retail $566.13, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/17755200/8c87d2ef-fed1-414f-9d3a-8bf5c8168823.jpg
-- **Tropical Baby Sea Turtle Flannel Fleece Blanket 3D Ocean Waves Flannel Soft Plush Throw Blanket Cozy Blankets For Bed Chair Car Sofa Couch Bedroom 75x100cm 130x150cm** — SKU `CJ-1950793662124625922`, cost $8.22, suggested retail $12.33, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/8947c499-18e9-4cf7-af10-8f2f4914700d.jpg, chart:  $16.54
-- **Chunky Cable Knit Throw Blanket Lightweight Burgundy Organic Cotton Blanket For Sofa Couch Bed Baby Nursery, Rustic Shabby Chic Modern Farmhouse, 51 X 63 Give Laundering Bag** — SKU `CJ-2115495099358576642`, cost $94.99, suggested retail $142.48, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/85c2fc63-4a33-4700-af28-e2abbbe82834.jpg
-- **(60"x50") Flannel Naruto Blanket Naruto Blanket Air Conditioning Blanket Amazon Nap Blanket Flannel Blanket Blanket** — SKU `CJ-2096980705393532929`, cost $3.70, suggested retail $5.55, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/6PD73PK4T79VPT5CPMK2AG0GN4.png
-- **(60"x50")Naruto Neon Blanket Cute Blanket Warm Blanket Flange Soft And Comfortable Blanket Home Travel Blanket Bed Linings Birthday Gift** — SKU `CJ-2096980732791808001`, cost $3.70, suggested retail $5.55, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/4GW16NBHC28M488XT6N1YBWE4W.png
-- **Grey Fleece Blanket, Soft Flannel Bed Blanket** — SKU `CJ-2104653147586285569`, cost $39.99, suggested retail $59.99, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/5b19fe7b-71ab-422b-b199-2c573eca445f.png
+- **Curved Boneless Sofa Compression Modular 110'' Sectional Grey High-Density Couches Sleeper For Living Room Bedroom Apartment Lounge Chenille** — SKU `CJ-2041368128284971009`, cost $351.42, suggested retail $527.13, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/17755200/b4dbfef6-f332-479f-9a09-3fc1bc4fdcd9.jpg
+- **Horror Blanket Ghost Halloween Throw Blanket Merry Before Christmas Travel Blanket For Bedroom Living Room** — SKU `CJ-2123272934313861122`, cost $10.18, suggested retail $15.27, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/saleyee-import/79abfad74e0d4c05b62861ec468fa443.jpeg
+- **1pc Colorful Butterfly Printed Blanket, Skin Friendly Soft Casual Blanket, Cover Blanket, Multi Scene Warm Decorative Blanket, Suitable For All Seasons** — SKU `CJ-1988842394949156866`, cost $9.48, suggested retail $14.22, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/85613e30-1d57-4242-ad23-61edbb7262c6.jpg, chart:  $16.54
+- **15 oz. Jute Mesh Mat Blanket Erosion Control Blanket** — SKU `CJ-2115721347211591682`, cost $104.00, suggested retail $156.00, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/doba-import/33849c31fe194d2d8d1ed776fbc7c3cc.jpg
+- **Pet Blanket For Dogs Cats, 300GSM Ultra Soft Coral Fleece Blanket, Washable Small Dog Cat Blanket** — SKU `CJ-2082898128163672065`, cost $25.55, suggested retail $38.33, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/783ec0a0-daeb-4a8d-87ce-ef6b8510e9a9.png
+- **1pc Cute Cartoon Squirrel Printed Blanket, Soft And Skin Friendly Casual Blanket, Cover Blanket, Multi Scene Warm Decorative Blanket, Suitable For All Seasons** — SKU `CJ-1988848567616401409`, cost $11.03, suggested retail $16.54, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/3776c8ab-c233-4881-a228-56f433eb9a45.jpg
+- **1PC Plush Throw Blanket, Soft Fuzzy Flannel Blanket, Cozy Warm Blanket For Bed Sofa Bedroom, All Season Use** — SKU `CJ-2102594386054103041`, cost $7.67, suggested retail $11.51, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/2ca47419-3ac7-42d2-b788-1781a277d4ac.jpg, chart:  $29.79
+- **1pc Shaggy Blanket Plush Faux Fur Blanket For Bed Sofa Ultra Soft Luxury Sherpa Blanket Rainbow Colorful Blanket（temu can only be self-picked up）** — SKU `CJ-2116403613205192706`, cost $28.82, suggested retail $43.23, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/saleyee-import/8f50041c6005438ca1c3754058dfd931.jpg
+- **green Christmas blanket-80x60in** — SKU `CJ-2117564636388704258`, cost $4.50, suggested retail $6.75, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/092H82AYTT907RVC6TRQRDG9BB.jpg
+- **green Christmas blanket-50x40in** — SKU `CJ-2117564669173379073`, cost $2.50, suggested retail $3.75, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/092H82AYTT907RVC6TRQRDG9BB.jpg
 
 ## Skipped
 
@@ -26,31 +26,31 @@
 - `CJ-1980219706707922946` — already in products.json
 - `CJ-1975736616671141890` — already in products.json
 - `CJ-1980214929482100738` — already in products.json
-- `CJ-1975487425269096450` — already in products.json
 - `CJ-1975735578102751233` — already in products.json
-- `CJ-1975495462776102913` — already in products.json
-- `CJ-1975493707912863746` — already in products.json
+- `CJ-1975487425269096450` — already in products.json
 - `CJ-1975492379423514626` — already in products.json
 - `CJ-1975733540304347138` — already in products.json
+- `CJ-1975495462776102913` — already in products.json
+- `CJ-1975493707912863746` — already in products.json
 - `CJ-2605100126491605700` — already in products.json
 - `CJ-1355410107994869760` — already in products.json
 - `CJ-1880465339466809345` — already in products.json
 - `CJ-1363713977607131136` — already in products.json
 - `CJ-1970785096739979266` — already in products.json
-- `CJ-1692462303205134336` — already in products.json
 - `CJ-1665261893595959296` — already in products.json
+- `CJ-1692462303205134336` — already in products.json
 - `CJ-2034164422854230018` — bulk-pack name: "3Pcs Infant Baby Girl Outfits,Summer Clothes Sets Ruffle Ribbed Romper"
-- `CJ-2096999475415638017` — already in products.json
 - `CJ-2096999416154587137` — already in products.json
 - `CJ-2096999455346163713` — already in products.json
 - `CJ-2096999496550735874` — already in products.json
 - `CJ-2096999435393859586` — already in products.json
+- `CJ-2096999475415638017` — already in products.json
 - `CJ-2038958473894187010` — already in products.json
 - `CJ-2109541369727991809` — already in products.json
 - `CJ-2109561210287472641` — already in products.json
+- `CJ-2034217777951567873` — already in products.json
 - `CJ-2034231659659161602` — already in products.json
 - `CJ-2046132746618761218` — already in products.json
-- `CJ-2034217777951567873` — already in products.json
 - `CJ-2076385609824759809` — already in products.json
 - `CJ-1980883460948873217` — already in products.json
 - `CJ-2095824735909756930` — already in products.json
@@ -63,12 +63,13 @@
 - `CJ-2124876919602253825` — bulk-pack name: "Back & Side Sleeper Bed Pillow, King - Extra Firm Support (4 Pack)"
 - `CJ-2119701569040936962` — bulk-pack name: "Back & Side Sleeper Bed Pillow, King - Extra Firm Support (4 Pack)"
 - `CJ-2065634886714630145` — already in products.json
-- `CJ-2100421145207361538` — already in products.json
 - `CJ-1989163700611432449` — already in products.json
 - `CJ-1989161288952725505` — already in products.json
+- `CJ-2100421145207361538` — already in products.json
 - `CJ-2100421160176832513` — bulk-pack name: "2pcs Cervical Neck Pillow - Contour Neck Pillows for Neck Pain Relief, Ergonomic Side Sleeper Pillow for Sleeping"
 - `CJ-2052590690967408642` — already in products.json
 - `CJ-2009649483414016001` — already in products.json
+- ...and 9 more.
 
 ## What still needs Diana
 
