@@ -1,21 +1,21 @@
 # CJ sync report
 
-- Run: 2026-12-02T16:08:32.874Z (live write)
+- Run: 2026-12-03T16:22:39.289Z (live write)
 - Keywords: baby onesie, baby romper, baby sleeper, baby blanket, baby dress, baby hat, baby shoes, baby gift set
-- Added: 10 (cap: 10) — Skipped: 89 — Already in file: 108
+- Added: 10 (cap: 10) — Skipped: 100 — Already in file: 118
 
 ## Added
 
-- **39x55In Fleece Wearable Blanket Shawl Soft Plaid Wrap Blanket For Women Men Cozy Throw Blanket For Home Office Sofa Travel** — SKU `CJ-2120063203072225281`, cost $25.59, suggested retail $38.39, Socks & Accessories, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/4b5dec47-c135-452b-b1b3-6c3fda47b958.jpg
-- **Mommbaby Newborn Baby Thin Swaddle And Hat, Integrated Straight Cute Cartoon Design** — SKU `CJ-2097030315580383233`, cost $2.50, suggested retail $3.75, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/1C550VB0QH95NS6EMRJDT48ZSN.jpg
-- **Mommbaby Newborn Baby Thin Swaddle And Hat, Integrated Straight Cute Cartoon Design** — SKU `CJ-2097030137623371777`, cost $2.50, suggested retail $3.75, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/0RDKSZ8BE78KDB52P7CZT0FHBS.jpg
-- **Mommbaby Newborn Baby Thin Swaddle And Hat, Integrated Straight Cute Cartoon Design** — SKU `CJ-2097030356063805442`, cost $2.50, suggested retail $3.75, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/3G2JXXPSRP9C780VVHWG8WHR4Y.JPG
-- **Mommbaby Newborn Baby Thin Swaddle And Hat, Integrated Straight Cute Cartoon Design** — SKU `CJ-2097030276698103810`, cost $2.50, suggested retail $3.75, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/087X6RP3X48AX8F8R7ZF8R7FAV.jpg
-- **Mommbaby Newborn Baby Thin Swaddle And Hat, Integrated Straight Cute Cartoon Design** — SKU `CJ-2097030395388788738`, cost $2.50, suggested retail $3.75, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/6ATPRB6YXW8NAVJD7PZ64DZW2R.JPG
-- **Mommbaby Newborn Baby Thin Swaddle And Hat, Integrated Straight Cute Cartoon Design** — SKU `CJ-2097030375168860162`, cost $2.50, suggested retail $3.75, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/7GVK50JBQE8D4B0H91NF4ZFD18.JPG
-- **Mommbaby Newborn Baby Swaddling And Hat To Prevent Startle Reflex, Spring And Summer Baby Small Months Old Sleeping Bag** — SKU `CJ-2097030157546315777`, cost $2.50, suggested retail $3.75, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/2JDGP4695H9RJRT7KH7TJGRG21.jpg
-- **Mommbaby Newborn Baby Swaddling And Hat To Prevent Startle Reflex, Spring And Summer Baby Small Months Old Sleeping Bag** — SKU `CJ-2097030196713807874`, cost $2.50, suggested retail $3.75, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/6TR7P9AQK88EKAAN4KZ0Z6ZCKF.jpg
-- **Mommbaby Newborn Baby Swaddling And Hat To Prevent Startle Reflex, Spring And Summer Baby Small Months Old Sleeping Bag** — SKU `CJ-2097030176999497730`, cost $2.50, suggested retail $3.75, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/719NWBPP6G9WDSD57GJ7MHXMBE.jpg
+- **Retro Color Matching Baseball Cap Baby Boy And Girl Summer Sun Protection Hat** — SKU `CJ-2506270543071609900`, cost $2.01, suggested retail $3.01, Socks & Accessories, pic: yes, US warehouse: yes, img: https://oss-cf.cjdropshipping.com/product/2025/06/27/05/a8759474-e55e-4646-8534-ae67128e1349_trans.jpeg
+- **Baby Boys' Hat And Mitten Combo Bonnets - Blue 0-3M - 100% Cotton, Double-Layered, Knot Detail, Machine Washable** — SKU `CJ-2044693540143071234`, cost $13.15, suggested retail $19.73, Socks & Accessories, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/17762976/ebbaaac4-02a9-4300-9235-de9c9ee90fbc.jpg
+- **(  70  )Newborn Baby My First Christmas Outfit Boy Girl Elf Santa Claus Costumes Long Sleeve Romper Jumpsuit with Hat Set** — SKU `CJ-2117563354631815169`, cost $2.50, suggested retail $3.75, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/33NY2NHN4D9E19AT4KYNV4ZX63.png
+- **Spring And Autumn Baby Soft Sole Toddler Shoes** — SKU `CJ-1492385447660359680`, cost $1.33, suggested retail $2.00, Socks & Accessories, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/b217cf24-e241-4d10-a289-aaf0d9064b27.jpg
+- **25 New Cartoon Animal Dog Series Hole Shoes, Flower Shoes, Buckle Accessories, Cute Garden Shoes Decoration** — SKU `CJ-2096975683658211329`, cost $1.70, suggested retail $2.55, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/648S7374D68C2A20PZVWSWW60W.png
+- **( Red-39 Size ) New Anti Slip Breathable Men's And Women's Football Shoes Rugby Shoes** — SKU `CJ-2096979881486508033`, cost $5.30, suggested retail $7.95, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/4AEGVXNP1M98XRVG6A35PEFJM3.png
+- **( Red-42 Size) New Anti Slip Breathable Men's And Women's Football Shoes Rugby Shoes** — SKU `CJ-2096979770214735873`, cost $5.30, suggested retail $7.95, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/6WV4MMW3P591NS72GS6HYD0V1T.png
+- **( Green-45 Size) New Anti Slip Breathable Men's And Women's Football Shoes Rugby Shoes** — SKU `CJ-2096979248065830914`, cost $5.30, suggested retail $7.95, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/4MNFY1MMND8BP95A68HDHJXHSZ.png
+- **( Green-38 Size) New Anti Slip Breathable Men's And Women's Football Shoes Rugby Shoes** — SKU `CJ-2096979352764317698`, cost $5.30, suggested retail $7.95, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/1X81FR0TBK92TV4C5RDYPMP6B7.png
+- **( Green-37 Size) New Anti Slip Breathable Men's And Women's Football Shoes Rugby Shoes** — SKU `CJ-2096979451791835138`, cost $5.30, suggested retail $7.95, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/596YCHSP288E7BF6MBTPYSPSKH.png
 
 ## Skipped
 
@@ -26,12 +26,12 @@
 - `CJ-1975736616671141890` — already in products.json
 - `CJ-1980219706707922946` — already in products.json
 - `CJ-1980214929482100738` — already in products.json
+- `CJ-1975493707912863746` — already in products.json
+- `CJ-1975495462776102913` — already in products.json
+- `CJ-1975733540304347138` — already in products.json
+- `CJ-1975492379423514626` — already in products.json
 - `CJ-1975735578102751233` — already in products.json
 - `CJ-1975487425269096450` — already in products.json
-- `CJ-1975492379423514626` — already in products.json
-- `CJ-1975733540304347138` — already in products.json
-- `CJ-1975495462776102913` — already in products.json
-- `CJ-1975493707912863746` — already in products.json
 - `CJ-2605100126491605700` — already in products.json
 - `CJ-1355410107994869760` — already in products.json
 - `CJ-1880465339466809345` — already in products.json
@@ -48,8 +48,8 @@
 - `CJ-2038958473894187010` — already in products.json
 - `CJ-2109541369727991809` — already in products.json
 - `CJ-2109561210287472641` — already in products.json
-- `CJ-2034231659659161602` — already in products.json
 - `CJ-2034217777951567873` — already in products.json
+- `CJ-2034231659659161602` — already in products.json
 - `CJ-2046132746618761218` — already in products.json
 - `CJ-2076385609824759809` — already in products.json
 - `CJ-1980883460948873217` — already in products.json
@@ -60,16 +60,16 @@
 - `CJ-2062367428126433281` — already in products.json
 - `CJ-1989169581977747457` — already in products.json
 - `CJ-2062009348456013825` — already in products.json
-- `CJ-2124876919602253825` — bulk-pack name: "Back & Side Sleeper Bed Pillow, King - Extra Firm Support (4 Pack)"
 - `CJ-2119701569040936962` — bulk-pack name: "Back & Side Sleeper Bed Pillow, King - Extra Firm Support (4 Pack)"
+- `CJ-2124876919602253825` — bulk-pack name: "Back & Side Sleeper Bed Pillow, King - Extra Firm Support (4 Pack)"
 - `CJ-2065634886714630145` — already in products.json
-- `CJ-1989163700611432449` — already in products.json
 - `CJ-1989161288952725505` — already in products.json
+- `CJ-1989163700611432449` — already in products.json
 - `CJ-2100421145207361538` — already in products.json
 - `CJ-2100421160176832513` — bulk-pack name: "2pcs Cervical Neck Pillow - Contour Neck Pillows for Neck Pain Relief, Ergonomic Side Sleeper Pillow for Sleeping"
 - `CJ-2052590690967408642` — already in products.json
-- `CJ-2009649483414016001` — already in products.json
-- ...and 39 more.
+- `CJ-2009649647394525186` — already in products.json
+- ...and 50 more.
 
 ## What still needs Diana
 
