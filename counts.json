@@ -1,14 +1,14 @@
 {
   "by_dept": {
     "Onesies & Rompers": 50,
-    "Socks & Accessories": 49,
-    "Baby Gift Sets": 27,
+    "Socks & Accessories": 51,
+    "Baby Gift Sets": 32,
     "Candles": 10,
     "Rompers & Jumpsuits": 6,
     "Sets & Outfits": 4,
     "Jackets": 1,
     "Jeans & Shorts": 1
   },
-  "discount": 65,
-  "total": 148
+  "discount": 68,
+  "total": 155
 }
