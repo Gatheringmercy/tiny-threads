@@ -1,1 +1,9 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","cleanUrls":true}
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "cleanUrls": true,
+ "functions": {
+  "api/create-checkout-session.js": {
+   "includeFiles": "products.json"
+  }
+ }
+}
