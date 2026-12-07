@@ -47,35 +47,34 @@ footer{border-top:2px solid var(--pink);padding:28px 20px;text-align:center;colo
 <body>
 <video id="bg" src="bg.mp4" muted loop autoplay playsinline aria-hidden="true"></video>
 <div id="bgwrap" aria-hidden="true"></div>
-<header><h1>Precious Threads<span>Soft baby clothes</span></h1><span class="badge">DRAFT PREVIEW &mdash; not live yet</span></header>
+<header><h1>Precious Threads<span>Soft baby clothes</span></h1></header>
 <section class="hero">
 <video src="hero.mp4" poster="hero-poster.jpg" muted loop autoplay playsinline preload="metadata" aria-label="Precious Threads — baby clothes"></video>
 <div class="over"><h2>Precious Threads.</h2></div>
 </section>
 <main>
-<input class="search" id="q" type="search" placeholder="Search &mdash; try &lsquo;onesie&rsquo;, &lsquo;socks&rsquo;, &lsquo;romper&rsquo;&hellip;" oninput="render()">
+<input class="search" id="q" type="search" placeholder="Search &mdash; try &lsquo;romper&rsquo;, &lsquo;dress&rsquo;, &lsquo;pajamas&rsquo;&hellip;" oninput="render()">
 <div class="filters" id="filters"></div>
 <p class="count" id="count"></p>
 <div class="grid" id="grid"></div>
 
-<h2 class="sec">Discount / Blowout Sale</h2>
+<h2 class="sec" id="discountSec">Discount / Blowout Sale</h2>
 <div class="grid" id="discountGrid"></div>
 
 <h2 class="sec">Coming soon</h2>
 <div class="soon">
 <div class="card"><b>Sleepers</b></div>
-<div class="card"><b>Dresses</b></div>
 <div class="card"><b>Hats</b></div>
 <div class="card"><b>Blankets</b></div>
 <div class="card"><b>Tiny Shoes</b></div>
 <div class="card"><b>More Gift Sets</b></div>
 </div>
 </main>
-<footer>Precious Threads &mdash; draft preview, November 2026. Not live, nothing for sale yet.<br>Baby clothes only &middot; dropship only &middot; reasonable prices, modest markup over supplier cost.</footer>
+<footer>Precious Threads &mdash; Baby clothes only &middot; dropship only &middot; reasonable prices, modest markup over supplier cost.</footer>
 <div id="toast"></div>
 <script>
 let PRODUCTS=[]; let dept='All';
-const DEPTS=['All','Discount / Blowout','Onesies & Rompers','Socks & Accessories','Baby Gift Sets','Rompers & Jumpsuits','Sets & Outfits','Jackets','Jeans & Shorts'];
+const DEPTS=['All','Dresses','Onesies & Rompers','Outerwear','Pajamas','Pants & Bottoms','Sets & Outfits','Tops & Tees'];
 function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',3200)}
 if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){const b=document.getElementById('bg');if(b){b.pause();b.style.display='none'}}
 fetch('products.json').then(r=>r.json()).then(d=>{PRODUCTS=d;buildFilters();render()});
@@ -83,16 +82,34 @@ function buildFilters(){document.getElementById('filters').innerHTML=DEPTS.map(x
 function render(){
  const q=(document.getElementById('q').value||'').toLowerCase();
  const list=PRODUCTS.filter(p=>((dept==='All')||(dept==='Discount / Blowout'?p.discount:p.dept===dept))&&(!q||(p.name+' '+p.cat+' '+p.sku).toLowerCase().includes(q)));
- document.getElementById('count').textContent=list.length+' products shown of '+PRODUCTS.length+' in this preview.';
+ document.getElementById('count').textContent=list.length+' products shown of '+PRODUCTS.length+' in the store.';
  document.getElementById('grid').innerHTML=list.map(p=>card(p)).join('');
  const disc=PRODUCTS.filter(p=>p.discount);
+ document.getElementById('discountSec').style.display=disc.length?'':'none';
  document.getElementById('discountGrid').innerHTML=disc.map(p=>card(p)).join('');
 }
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+// Buy Now: ask the site's checkout function for a Stripe payment page.
+function startCheckout(btn){
+ const name=btn.getAttribute('data-name')||'';
+ const cents=Math.round(parseFloat(btn.getAttribute('data-price')||'0')*100);
+ const sku=btn.getAttribute('data-sku')||'';
+ if(!name||!cents){toast('Sorry \u2014 that item can\u2019t be checked out yet.');return;}
+ btn.disabled=true;
+ const oldText=btn.textContent;btn.textContent='Opening checkout\u2026';
+ fetch('/api/create-checkout-session',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,price_cents:cents,sku:sku})}).then(r=>r.json()).then(d=>{
+  if(d&&d.url){window.location.href=d.url;return;}
+  btn.disabled=false;btn.textContent=oldText;
+  toast('Checkout isn\u2019t ready yet \u2014 please try again in a moment.');
+ }).catch(()=>{
+  btn.disabled=false;btn.textContent=oldText;
+  toast('Checkout isn\u2019t ready yet \u2014 please try again in a moment.');
+ });
+}
 function card(p){
- const pic=p.has_pic?`<img src="${p.img}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`:`<div class="nopic">Picture on the supplier product page &mdash; review before live</div>`;
- const price=p.price?(p.retail?`Supplier cost $${p.price} &middot; suggested retail $${p.retail} <i>(modest markup) &mdash; price to verify</i>`:`Supplier cost $${p.price} <i>&mdash; price to verify</i>`):`Price to verify`;
- const link=p.url?`<br><a href="${p.url}" target="_blank" rel="noopener">See it on the supplier page</a> &middot; ${p.sku}`:` &middot; ${p.sku}`;
- const wh=p.warehouse?` &middot; ${p.warehouse}`:'';
- const note=p.note?`<div class="note">${p.note}</div>`:'';
- return `<div class="card">${pic}<div class="nm">${p.name}</div><div class="pr">${price}</div><div class="meta">${p.dept} &middot; ${p.source}${wh}${link}</div>${note}<button onclick="toast('Checkout coming soon. This is a draft preview &mdash; nothing is for sale yet.')">Buy &mdash; coming soon</button></div>`}
+ const pic=`<img src="${esc(p.img)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`;
+ const price=`$${esc(p.price)}`;
+ const note=p.note?`<div class="note">${esc(p.note)}</div>`:'';
+ const sizes=p.sizes?`<div class="meta">Sizes ${esc(p.sizes)}</div>`:'';
+ return `<div class="card">${pic}<div class="nm">${esc(p.name)}</div><div class="pr">${price}</div><div class="meta">${esc(p.dept)} &middot; ${esc(p.source)} &middot; ${esc(p.sku)}</div>${sizes}${note}<button onclick="startCheckout(this)" data-name="${esc(p.name)}" data-price="${esc(p.price)}" data-sku="${esc(p.sku)}">Buy</button></div>`}
 </script></body></html>
