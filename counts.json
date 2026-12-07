@@ -1,14 +1,16 @@
 {
-  "by_dept": {
-    "Onesies & Rompers": 51,
-    "Socks & Accessories": 52,
-    "Baby Gift Sets": 33,
-    "Candles": 10,
-    "Rompers & Jumpsuits": 6,
-    "Sets & Outfits": 4,
-    "Jackets": 1,
-    "Jeans & Shorts": 1
-  },
-  "discount": 69,
-  "total": 158
+ "by_dept": {
+  "Dresses": 10,
+  "Onesies & Rompers": 18,
+  "Outerwear": 6,
+  "Pajamas": 4,
+  "Pants & Bottoms": 4,
+  "Sets & Outfits": 18,
+  "Tops & Tees": 7
+ },
+ "discount": 0,
+ "total": 67,
+ "honeydew_go_live_set": 67,
+ "held_no_photo": 8,
+ "dropped_gone_or_oos": 7
 }
