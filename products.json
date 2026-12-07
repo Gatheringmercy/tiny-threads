@@ -2874,5 +2874,67 @@
     "url": "https://cjdropshipping.com/product/body-cleaning-care-orange-moisturizing-whitening-fragrance-gift-set-gentle-p-2113706989487976449.html",
     "us_warehouse": true,
     "warehouse": "US"
+  },
+  {
+    "batch": "CJ sync — 2026-12-07 (test)",
+    "cat": "Baby Gift Sets",
+    "dept": "Baby Gift Sets",
+    "discount": false,
+    "has_pic": true,
+    "img": "https://cf.cjdropshipping.com/54ebc2fa-002b-4b0f-bd15-01420aeaed8a.jpg",
+    "name": "Cozy Blanket, Heavyweight Thick Faux Fur Throw Blanket, Ultra Soft Dense Fluffy Plush Blanket, Warm Luxury Fuzzy Blanket For Couch, Bed, Sofa, Bedroom And Living Room",
+    "note": "CJ sync test import — review before live.",
+    "price": "28.00",
+    "price_ok": false,
+    "retail": "42.00",
+    "size_chart": [
+      {
+        "size": "",
+        "price": "67.50"
+      }
+    ],
+    "chart_label": "Choose a size:",
+    "chart_default": "first",
+    "sku": "CJ-2122619538227142657",
+    "source": "CJ Dropshipping",
+    "url": "https://cjdropshipping.com/product/cozy-blanket-heavyweight-thick-faux-fur-throw-blanket-ultra-soft-dense-fluffy-pl-p-2122619538227142657.html",
+    "us_warehouse": true,
+    "warehouse": "US"
+  },
+  {
+    "batch": "CJ sync — 2026-12-07 (test)",
+    "cat": "Accessories",
+    "dept": "Socks & Accessories",
+    "discount": true,
+    "has_pic": true,
+    "img": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/2AX1MHZRK28NCTQ043ZR4K32C0.png",
+    "name": "(  90  )Newborn Baby My First Christmas Outfit Boy Girl Elf Santa Claus Costumes Long Sleeve Romper Jumpsuit with Hat Set",
+    "note": "CJ sync test import — review before live.",
+    "price": "2.50",
+    "price_ok": false,
+    "retail": "3.75",
+    "sku": "CJ-2117563365104992257",
+    "source": "CJ Dropshipping",
+    "url": "https://cjdropshipping.com/product/90-newborn-baby-my-first-christmas-outfit-boy-girl-elf-santa-claus-costumes-long-p-2117563365104992257.html",
+    "us_warehouse": true,
+    "warehouse": "US"
+  },
+  {
+    "batch": "CJ sync — 2026-12-07 (test)",
+    "cat": "Onesies & Rompers",
+    "dept": "Onesies & Rompers",
+    "discount": false,
+    "has_pic": true,
+    "img": "https://cf.cjdropshipping.com/upload/20261019/4f0330d6-06ba-4607-85fe-08162d157d05/8064a4e6d1554c6da0a21a716037d796.jpg",
+    "name": "Festival Atmosphere Christmas Diy Art Set - Virgin Mary - Creative Gift",
+    "note": "CJ sync test import — review before live.",
+    "price": "14.99",
+    "price_ok": false,
+    "retail": "22.49",
+    "sku": "CJ-2112944804520325122",
+    "source": "CJ Dropshipping",
+    "url": "https://cjdropshipping.com/product/festival-atmosphere-christmas-diy-art-set-virgin-mary-creative-gift-p-2112944804520325122.html",
+    "us_warehouse": true,
+    "warehouse": "US"
   }
 ]
