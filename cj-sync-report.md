@@ -1,68 +1,26 @@
 # CJ sync report
 
-- Run: 2026-12-07T14:55:40.829Z (live write)
+- Run: 2026-12-08T14:54:49.277Z (live write)
 - Keywords: baby onesie, baby romper, baby sleeper, baby blanket, baby dress, baby hat, baby shoes, baby gift set
-- Added: 3 (cap: 10) — Skipped: 139 — Already in file: 155
+- Added: 10 (cap: 10) — Skipped: 0 — Already in file: 121
 
 ## Added
 
-- **Cozy Blanket, Heavyweight Thick Faux Fur Throw Blanket, Ultra Soft Dense Fluffy Plush Blanket, Warm Luxury Fuzzy Blanket For Couch, Bed, Sofa, Bedroom And Living Room** — SKU `CJ-2122619538227142657`, cost $28.00, suggested retail $42.00, Baby Gift Sets, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/54ebc2fa-002b-4b0f-bd15-01420aeaed8a.jpg, chart:  $67.50
-- **(  90  )Newborn Baby My First Christmas Outfit Boy Girl Elf Santa Claus Costumes Long Sleeve Romper Jumpsuit with Hat Set** — SKU `CJ-2117563365104992257`, cost $2.50, suggested retail $3.75, Socks & Accessories, pic: yes, US warehouse: yes, img: https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/2AX1MHZRK28NCTQ043ZR4K32C0.png
-- **Festival Atmosphere Christmas Diy Art Set - Virgin Mary - Creative Gift** — SKU `CJ-2112944804520325122`, cost $14.99, suggested retail $22.49, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/upload/20261019/4f0330d6-06ba-4607-85fe-08162d157d05/8064a4e6d1554c6da0a21a716037d796.jpg
+- **Sheer Lace Sexy Seductive Onesie** — SKU `CJ-1823901019307659264`, cost $1.19, suggested retail $1.79, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/08a6eee2-3b7a-4811-8dda-b473917673a4.jpg
+- **Mesh Peep-point Hollowed Out Onesie** — SKU `CJ-1814534783796924416`, cost $1.34, suggested retail $2.01, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/ecd9aad6-e987-4ad8-9fbe-8a3823d88be7.jpg
+- **Sexy Women's Transparent Hollow Onesie Sexy Underwear** — SKU `CJ-1816033321064222720`, cost $0.90, suggested retail $1.35, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/34ccda58-34a1-47ba-8054-b062cead0870.jpg
+- **Sexy Lace Lace Backless Split Sexy Onesie** — SKU `CJ-1813861188892512256`, cost $1.31, suggested retail $1.97, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/5e72de8e-dd0f-4285-9404-9d81d5d0de44.jpg
+- **Onesie Animal Fleece Pajamas Halloween Cosplay Costumes Sleepwear Party Wear** — SKU `CJ-1980214929482100738`, cost $25.00, suggested retail $37.50, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/7584d8f2-1689-4000-8cc9-b03d26f6ede6.jpg
+- **Onesie Animal Fleece Pajamas Halloween Cosplay Costumes Sleepwear Party Wear** — SKU `CJ-1975736616671141890`, cost $25.00, suggested retail $37.50, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/d8c8660c-28c4-4751-9ebe-19155a0b4af9.png
+- **Onesie Animal Fleece Pajamas Halloween Cosplay Costumes Sleepwear Party Wear** — SKU `CJ-1980219706707922946`, cost $25.00, suggested retail $37.50, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/de97cb13-ed4d-4ae1-a600-1c9e5f937b5b.jpg
+- **Onesie Animal Fleece Pajamas Halloween Cosplay Costumes Sleepwear Party Wear** — SKU `CJ-1975492379423514626`, cost $25.00, suggested retail $37.50, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/cd6f3bc8-3c71-4864-bb7c-b02a82e3c68d.jpg
+- **Onesie Animal Fleece Pajamas Halloween Cosplay Costumes Sleepwear Party Wear** — SKU `CJ-1975733540304347138`, cost $25.00, suggested retail $37.50, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/604c956f-130c-479b-86d5-d82f5031f9d3.jpg
+- **Onesie Animal Fleece Pajamas Halloween Cosplay Costumes Sleepwear Party Wear** — SKU `CJ-1975735578102751233`, cost $25.00, suggested retail $37.50, Onesies & Rompers, pic: yes, US warehouse: yes, img: https://cf.cjdropshipping.com/be5d9fa0-f12d-4579-be63-d77adb6a82b5.png
 
 ## Skipped
 
-- `CJ-1823901019307659264` — already in products.json
-- `CJ-1814534783796924416` — already in products.json
-- `CJ-1816033321064222720` — already in products.json
-- `CJ-1813861188892512256` — already in products.json
-- `CJ-1975736616671141890` — already in products.json
-- `CJ-1980219706707922946` — already in products.json
-- `CJ-1980214929482100738` — already in products.json
-- `CJ-1975492379423514626` — already in products.json
-- `CJ-1975733540304347138` — already in products.json
-- `CJ-1975487425269096450` — already in products.json
-- `CJ-1975735578102751233` — already in products.json
-- `CJ-1975493707912863746` — already in products.json
-- `CJ-1975495462776102913` — already in products.json
-- `CJ-2605100126491605700` — already in products.json
-- `CJ-1355410107994869760` — already in products.json
-- `CJ-1880465339466809345` — already in products.json
-- `CJ-1363713977607131136` — already in products.json
-- `CJ-1970785096739979266` — already in products.json
-- `CJ-1665261893595959296` — already in products.json
-- `CJ-1692462303205134336` — already in products.json
-- `CJ-2034164422854230018` — bulk-pack name: "3Pcs Infant Baby Girl Outfits,Summer Clothes Sets Ruffle Ribbed Romper"
-- `CJ-2096999435393859586` — already in products.json
-- `CJ-2096999496550735874` — already in products.json
-- `CJ-2096999416154587137` — already in products.json
-- `CJ-2096999455346163713` — already in products.json
-- `CJ-2096999475415638017` — already in products.json
-- `CJ-2038958473894187010` — already in products.json
-- `CJ-2109541369727991809` — already in products.json
-- `CJ-2109561210287472641` — already in products.json
-- `CJ-2034231659659161602` — already in products.json
-- `CJ-2034217777951567873` — already in products.json
-- `CJ-2046132746618761218` — already in products.json
-- `CJ-2076385609824759809` — already in products.json
-- `CJ-1980883460948873217` — already in products.json
-- `CJ-2095824735909756930` — already in products.json
-- `CJ-2062364425278640130` — already in products.json
-- `CJ-2062367742672150530` — already in products.json
-- `CJ-2062367428126433281` — already in products.json
-- `CJ-1989169581977747457` — already in products.json
-- `CJ-2062009348456013825` — already in products.json
-- `CJ-2119701569040936962` — bulk-pack name: "Back & Side Sleeper Bed Pillow, King - Extra Firm Support (4 Pack)"
-- `CJ-2124876919602253825` — bulk-pack name: "Back & Side Sleeper Bed Pillow, King - Extra Firm Support (4 Pack)"
-- `CJ-2065634886714630145` — already in products.json
-- `CJ-1989163700611432449` — already in products.json
-- `CJ-1989161288952725505` — already in products.json
-- `CJ-2100421145207361538` — already in products.json
-- `CJ-2100421160176832513` — bulk-pack name: "2pcs Cervical Neck Pillow - Contour Neck Pillows for Neck Pain Relief, Ergonomic Side Sleeper Pillow for Sleeping"
-- `CJ-2052590690967408642` — already in products.json
-- `CJ-2009649647394525186` — already in products.json
-- `CJ-2003355573292019714` — already in products.json
-- ...and 89 more.
+_None._
+
 
 ## What still needs Diana
 

@@ -1,17 +1,13 @@
 {
- "by_dept": {
-  "Dresses": 18,
-  "Onesies & Rompers": 30,
-  "Outerwear": 12,
-  "Pajamas": 12,
-  "Pants & Bottoms": 8,
-  "Sets & Outfits": 28,
-  "Tops & Tees": 13
- },
- "discount": 0,
- "total": 121,
- "honeydew_go_live_set": 67,
- "honeydew_fill_dec7": 54,
- "held_no_photo": 8,
- "dropped_gone_or_oos": 7
+  "by_dept": {
+    "Outerwear": 12,
+    "Dresses": 18,
+    "Sets & Outfits": 28,
+    "Onesies & Rompers": 40,
+    "Tops & Tees": 13,
+    "Pants & Bottoms": 8,
+    "Pajamas": 12
+  },
+  "discount": 4,
+  "total": 131
 }
