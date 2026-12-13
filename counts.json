@@ -3,12 +3,13 @@
     "Outerwear": 12,
     "Dresses": 18,
     "Sets & Outfits": 28,
-    "Onesies & Rompers": 76,
+    "Onesies & Rompers": 79,
     "Tops & Tees": 13,
     "Pants & Bottoms": 8,
     "Pajamas": 12,
-    "Socks & Accessories": 4
+    "Socks & Accessories": 4,
+    "Baby Gift Sets": 7
   },
-  "discount": 12,
-  "total": 171
+  "discount": 14,
+  "total": 181
 }
