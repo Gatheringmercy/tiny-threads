@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Precious Threads — Baby Clothes</title>
+<title>Precious Threads — Christmas Baby and Children Gifts</title><meta name="description" content="Christmas baby and children clothing. Order standard shipping by December 18, priority or express by December 21, next day by December 22. Delivery by Christmas is not guaranteed.">
 <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Baloo+2:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#FFF9F2;--surface:#FFFFFF;--pink:#F2A7BB;--pink-deep:#D97B96;--blue:#A8D0E6;--mint:#BFE3CF;--cream:#FFF3E4;--accent:#D97B96;--text:#5B4A42;--muted:#9A8578;--line:#F3D9DE;--sans:'Quicksand',sans-serif;--display:'Baloo 2',cursive}
@@ -47,12 +47,14 @@ footer{border-top:2px solid var(--pink);padding:28px 20px;text-align:center;colo
 <body>
 <video id="bg" src="bg.mp4" muted loop autoplay playsinline aria-hidden="true"></video>
 <div id="bgwrap" aria-hidden="true"></div>
-<header><h1>Precious Threads<span>Soft baby clothes</span></h1></header>
+<header><h1>Precious Threads<span>Baby and children clothing</span></h1><div class="badge">Christmas Delivery Selection — Order Now</div></header>
 <section class="hero">
 <video src="hero.mp4" poster="hero-poster.jpg" muted loop autoplay playsinline preload="metadata" aria-label="Precious Threads — baby clothes"></video>
-<div class="over"><h2>Precious Threads.</h2></div>
+<div class="over"><h2>Christmas Gifts for Babies and Children</h2><p>Order by December 18 for standard shipping. Priority and express options are available at checkout through December 21, and next day through December 22. Delivery by Christmas is not guaranteed.</p></div>
 </section>
 <main>
+<h2 class="sec">Christmas Gift Selection</h2><p class="count">Last-minute Christmas shopping, with shipping choices shown at checkout.</p><div class="grid" id="christmasGrid"></div>
+<h2 class="sec">Full Catalog</h2>
 <input class="search" id="q" type="search" placeholder="Search &mdash; try &lsquo;romper&rsquo;, &lsquo;dress&rsquo;, &lsquo;pajamas&rsquo;&hellip;" oninput="render()">
 <div class="filters" id="filters"></div>
 <p class="count" id="count"></p>
@@ -62,7 +64,7 @@ footer{border-top:2px solid var(--pink);padding:28px 20px;text-align:center;colo
 <div class="grid" id="discountGrid"></div>
 
 </main>
-<footer>Precious Threads &mdash; Baby and children&rsquo;s clothing and gift sets.</footer>
+<footer>Precious Threads &mdash; Baby and children&rsquo;s clothing and gift sets.<br>Standard shipping generally takes 3 to 6 days. Order by December 18 for standard shipping, December 21 for priority or express, and December 22 for next day. Shipping is calculated at checkout. Delivery by Christmas is not guaranteed.</footer>
 <div id="toast"></div>
 <script>
 let PRODUCTS=[]; let dept='All';
@@ -76,6 +78,7 @@ function render(){
  const list=PRODUCTS.filter(p=>((dept==='All')||(dept==='Special Offers'?p.discount:p.dept===dept))&&(!q||(p.name+' '+p.cat+' '+p.sku).toLowerCase().includes(q)));
  document.getElementById('count').textContent=list.length+' products shown of '+PRODUCTS.length+' in the store.';
  document.getElementById('grid').innerHTML=list.map(p=>card(p)).join('');
+ document.getElementById('christmasGrid').innerHTML=PRODUCTS.filter(p=>/christmas|santa|reindeer|gingerbread|nutcracker|snowman|holiday/i.test(p.name)).slice(0,24).map(p=>card(p)).join('');
  const disc=PRODUCTS.filter(p=>p.discount);
  document.getElementById('discountSec').style.display=disc.length?'':'none';
  document.getElementById('discountGrid').innerHTML=disc.map(p=>card(p)).join('');

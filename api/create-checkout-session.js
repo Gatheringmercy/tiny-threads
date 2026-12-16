@@ -129,6 +129,7 @@ module.exports = async (req, res) => {
   const origin = (req.headers.origin || host).replace(/\/$/, "");
 
   let lineItems;
+  let subtotalCents = 0;
   let sessionMeta = {};
   try {
     const catalog = await loadCatalog(req.headers.host);
@@ -145,6 +146,7 @@ module.exports = async (req, res) => {
         },
         quantity: l.qty,
       }));
+      subtotalCents = resolved.subtotalCents;
       sessionMeta = { order_type: "cart" };
     } else {
       // ---- Buy Now (single item), price validated against the catalog ----
@@ -171,6 +173,7 @@ module.exports = async (req, res) => {
           quantity: 1,
         },
       ];
+      subtotalCents = priceCents;
       sessionMeta = { order_type: "single" };
     }
   } catch (err) {
@@ -191,6 +194,12 @@ module.exports = async (req, res) => {
       success_url: origin + "/?paid=1",
       cancel_url: origin + "/?cancelled=1",
       shipping_address_collection: { allowed_countries: ["US"] },
+      shipping_options: [
+        { shipping_rate_data: { type: "fixed_amount", fixed_amount: { amount: subtotalCents < 2000 ? 599 : subtotalCents < 3000 ? 699 : subtotalCents < 6000 ? 999 : 1500, currency: "usd" }, display_name: "Standard Shipping", delivery_estimate: { minimum: { unit: "business_day", value: 3 }, maximum: { unit: "business_day", value: 6 } } } },
+        { shipping_rate_data: { type: "fixed_amount", fixed_amount: { amount: subtotalCents < 10000 ? 1999 : 2999, currency: "usd" }, display_name: "Priority Shipping", delivery_estimate: { minimum: { unit: "business_day", value: 3 }, maximum: { unit: "business_day", value: 4 } } } },
+        { shipping_rate_data: { type: "fixed_amount", fixed_amount: { amount: 3500, currency: "usd" }, display_name: "Express 3 Day", delivery_estimate: { minimum: { unit: "business_day", value: 3 }, maximum: { unit: "business_day", value: 3 } } } },
+        { shipping_rate_data: { type: "fixed_amount", fixed_amount: { amount: 8000, currency: "usd" }, display_name: "Express Next Day", delivery_estimate: { minimum: { unit: "business_day", value: 1 }, maximum: { unit: "business_day", value: 1 } } } },
+      ],
       metadata: sessionMeta,
       line_items: lineItems,
     });
