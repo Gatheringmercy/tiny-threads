@@ -53,8 +53,10 @@ footer{border-top:2px solid var(--pink);padding:28px 20px;text-align:center;colo
 <div class="over"><h2>Christmas Gifts for Babies and Children</h2><p>For the best chance of Christmas delivery, order by December 16 for standard shipping, December 17 for priority or express, and December 21 for next day. Orders need 1 to 2 business days of turnaround before shipping, so later orders may arrive after Christmas. Delivery by Christmas is not guaranteed.</p></div>
 </section>
 <main>
-<h2 class="sec">Christmas Gift Selection</h2><p class="count">Last-minute Christmas shopping, with shipping choices shown at checkout.</p><div class="grid" id="christmasGrid"></div>
-<h2 class="sec">Full Catalog</h2>
+<h2 class="sec">Christmas Gifts to Grab First</h2><p class="count">Festive dresses, rompers, pajamas and two-piece outfits for babies and children — pictured below from $15.98 to $27.98, before shipping. Shipping choices are shown at checkout.</p><div class="filters"><a href="#under20"><button type="button">Gifts under $20</button></a><a href="#pajamasSets"><button type="button">Pajamas &amp; two-piece sets</button></a><a href="#fullCatalog"><button type="button">Full catalog</button></a></div><div class="grid" id="christmasGrid"></div>
+<h2 class="sec" id="under20">Christmas Gifts Under $20</h2><p class="count">Affordable Christmas tops, rompers and outfits, before shipping.</p><div class="grid" id="under20Grid"></div>
+<h2 class="sec" id="pajamasSets">Christmas Pajamas &amp; Two-Piece Sets</h2><p class="count">Cozy pajama sets and ready-to-give outfits for Christmas morning and family photos, before shipping.</p><div class="grid" id="pajamasGrid"></div>
+<h2 class="sec" id="fullCatalog">Full Catalog</h2>
 <input class="search" id="q" type="search" placeholder="Search &mdash; try &lsquo;romper&rsquo;, &lsquo;dress&rsquo;, &lsquo;pajamas&rsquo;&hellip;" oninput="render()">
 <div class="filters" id="filters"></div>
 <p class="count" id="count"></p>
@@ -78,10 +80,58 @@ function render(){
  const list=PRODUCTS.filter(p=>((dept==='All')||(dept==='Special Offers'?p.discount:p.dept===dept))&&(!q||(p.name+' '+p.cat+' '+p.sku).toLowerCase().includes(q)));
  document.getElementById('count').textContent=list.length+' products shown of '+PRODUCTS.length+' in the store.';
  document.getElementById('grid').innerHTML=list.map(p=>card(p)).join('');
- document.getElementById('christmasGrid').innerHTML=PRODUCTS.filter(p=>/christmas|santa|reindeer|gingerbread|nutcracker|snowman|holiday/i.test(p.name)).slice(0,24).map(p=>card(p)).join('');
+ renderChristmasFront();
  const disc=PRODUCTS.filter(p=>p.discount);
  document.getElementById('discountSec').style.display=disc.length?'':'none';
  document.getElementById('discountGrid').innerHTML=disc.map(p=>card(p)).join('');
+}
+function renderChristmasFront(){
+ const christmas=PRODUCTS.filter(p=>p.img&&/christmas|santa|reindeer|gingerbread|nutcracker|snowman|holiday/i.test(p.name));
+ const byName=n=>christmas.find(p=>p.name.toLowerCase()===n.toLowerCase());
+ const pick=(names,fallback,count,used)=>{
+  const out=[];
+  names.forEach(n=>{const p=byName(n);if(p&&!used.has(p.sku)){out.push(p);used.add(p.sku)}});
+  fallback.forEach(p=>{if(out.length<count&&!used.has(p.sku)){out.push(p);used.add(p.sku)}});
+  return out.slice(0,count);
+ };
+ const used=new Set();
+ const front=pick([
+  'Pink christmas tree sequin dress',
+  'Red stripe santa claus embroidery pajama set',
+  'Green santa print ruffle pajama set',
+  'Blue Santa Claus Bamboo Pajama Set',
+  'Gray stripe santa french knot jogger set',
+  'Blue Milk Santa Cookies Ruffle Dress',
+  'Pink nutcracker embroidery ruffle dress',
+  'Red Christmas Tree Embroidery Romper',
+  'Blue Plaid Gingerbread Embroidery Romper',
+  'Green christmas tree embroidery stripe top',
+  'Grey christmas santa claus sweatshirt',
+  'Red christmas teddy bear bamboo pajama set'
+ ],christmas.filter(p=>parseFloat(p.price)<=27.98),12,used);
+ const under20=pick([
+  'Mint santa claus applique top',
+  'Khaki reindeer print top',
+  'Sage Christmas Embroidery Romper',
+  'Green Santa Embroidery Romper',
+  'Green Christmas Tree Embroidery Bubble',
+  'Pink Christmas Tree Bow Romper',
+  'Blue stripe santa claus embroidery romper',
+  'Pink Christmas Tree Embroidery Ruffle Bubble'
+ ],christmas.filter(p=>parseFloat(p.price)<20).sort((a,b)=>parseFloat(a.price)-parseFloat(b.price)),8,used);
+ const pajamas=pick([
+  'Green christmas tree bow pajama set',
+  'Christmas tree ruffle pajama set',
+  'Red stripe santa embroidery pajama set',
+  'Red stripe christmas tree embroidery pajama set',
+  'Mint santa claus applique pants set',
+  'Reindeer gingerbread embroidery stripe pants set',
+  'Pink santa print girl pajamas',
+  'Green christmas tree bamboo pajama set'
+ ],christmas.filter(p=>/pajama|pants set|jogger set|2pc set/i.test(p.name)&&parseFloat(p.price)<=27.98),8,used);
+ document.getElementById('christmasGrid').innerHTML=front.map(p=>card(p)).join('');
+ document.getElementById('under20Grid').innerHTML=under20.map(p=>card(p)).join('');
+ document.getElementById('pajamasGrid').innerHTML=pajamas.map(p=>card(p)).join('');
 }
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 // Buy Now: ask the site's checkout function for a Stripe payment page.
@@ -102,7 +152,7 @@ function startCheckout(btn){
  });
 }
 function card(p){
- const pic=`<img src="${esc(p.img)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`;
+ const pic=`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" onerror="this.style.visibility='hidden'">`;
  const price=`$${esc(p.price)}`;
  const note=p.note?`<div class="note">${esc(p.note)}</div>`:'';
  const sizes=p.sizes?`<div class="meta">Sizes ${esc(p.sizes)}</div>`:'';
