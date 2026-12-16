@@ -58,19 +58,11 @@ footer{border-top:2px solid var(--pink);padding:28px 20px;text-align:center;colo
 <p class="count" id="count"></p>
 <div class="grid" id="grid"></div>
 
-<h2 class="sec" id="discountSec">Discount / Blowout Sale</h2>
+<h2 class="sec" id="discountSec">Special Offers</h2>
 <div class="grid" id="discountGrid"></div>
 
-<h2 class="sec">Coming soon</h2>
-<div class="soon">
-<div class="card"><b>Sleepers</b></div>
-<div class="card"><b>Hats</b></div>
-<div class="card"><b>Blankets</b></div>
-<div class="card"><b>Tiny Shoes</b></div>
-<div class="card"><b>More Gift Sets</b></div>
-</div>
 </main>
-<footer>Precious Threads &mdash; Baby clothes only &middot; dropship only &middot; reasonable prices, modest markup over supplier cost.</footer>
+<footer>Precious Threads &mdash; Baby and children&rsquo;s clothing and gift sets.</footer>
 <div id="toast"></div>
 <script>
 let PRODUCTS=[]; let dept='All';
@@ -81,7 +73,7 @@ fetch('products.json').then(r=>r.json()).then(d=>{PRODUCTS=d;buildFilters();rend
 function buildFilters(){document.getElementById('filters').innerHTML=DEPTS.map(x=>`<button class="${x===dept?'on':''}" onclick="dept='${x.replace(/'/g,"\\'")}';buildFilters();render()">${x}</button>`).join('')}
 function render(){
  const q=(document.getElementById('q').value||'').toLowerCase();
- const list=PRODUCTS.filter(p=>((dept==='All')||(dept==='Discount / Blowout'?p.discount:p.dept===dept))&&(!q||(p.name+' '+p.cat+' '+p.sku).toLowerCase().includes(q)));
+ const list=PRODUCTS.filter(p=>((dept==='All')||(dept==='Special Offers'?p.discount:p.dept===dept))&&(!q||(p.name+' '+p.cat+' '+p.sku).toLowerCase().includes(q)));
  document.getElementById('count').textContent=list.length+' products shown of '+PRODUCTS.length+' in the store.';
  document.getElementById('grid').innerHTML=list.map(p=>card(p)).join('');
  const disc=PRODUCTS.filter(p=>p.discount);
@@ -111,5 +103,5 @@ function card(p){
  const price=`$${esc(p.price)}`;
  const note=p.note?`<div class="note">${esc(p.note)}</div>`:'';
  const sizes=p.sizes?`<div class="meta">Sizes ${esc(p.sizes)}</div>`:'';
- return `<div class="card">${pic}<div class="nm">${esc(p.name)}</div><div class="pr">${price}</div><div class="meta">${esc(p.dept)} &middot; ${esc(p.source)} &middot; ${esc(p.sku)}</div>${sizes}${note}<button onclick="startCheckout(this)" data-name="${esc(p.name)}" data-price="${esc(p.price)}" data-sku="${esc(p.sku)}">Buy</button></div>`}
-</script></body></html>
+ return `<div class="card">${pic}<div class="nm">${esc(p.name)}</div><div class="pr">${price}</div><div class="meta">${esc(p.dept)}</div>${sizes}${note}<button onclick="startCheckout(this)" data-name="${esc(p.name)}" data-price="${esc(p.price)}" data-sku="${esc(p.sku)}">Buy</button></div>`}
+</script><script>window.AI_CHAT_STORE='precious'</script><script src="/chat-widget.js" defer></script></body></html>
