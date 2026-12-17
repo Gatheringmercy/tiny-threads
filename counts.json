@@ -1,13 +1,10 @@
 {
-  "by_dept": {
-    "Dresses": 65,
-    "Sets & Outfits": 165,
-    "Tops & Tees": 14,
-    "Onesies & Rompers": 198,
-    "Pants & Bottoms": 8,
-    "Pajamas": 21,
-    "Outerwear": 14
-  },
-  "discount": 4,
-  "total": 485
+ "Dresses": 65,
+ "Sets & Outfits": 165,
+ "Tops & Tees": 14,
+ "Onesies & Rompers": 188,
+ "Pants & Bottoms": 8,
+ "Pajamas": 21,
+ "Outerwear": 14,
+ "total": 475
 }
