@@ -57,6 +57,7 @@ footer{border-top:2px solid var(--pink);padding:28px 20px;text-align:center;colo
 <h2 class="sec" id="under20">Christmas Gifts Under $20</h2><p class="count">Affordable Christmas tops, rompers and outfits, before shipping.</p><div class="grid" id="under20Grid"></div>
 <h2 class="sec" id="pajamasSets">Christmas Pajamas &amp; Two-Piece Sets</h2><p class="count">Cozy pajama sets and ready-to-give outfits for Christmas morning and family photos, before shipping.</p><div class="grid" id="pajamasGrid"></div>
 <h2 class="sec" id="fullCatalog">Full Catalog</h2>
+<input class="search" id="promoCode" type="text" placeholder="Discount code (if you have one)" aria-label="Discount code" autocomplete="off" style="margin-bottom:10px">
 <input class="search" id="q" type="search" placeholder="Search &mdash; try &lsquo;romper&rsquo;, &lsquo;dress&rsquo;, &lsquo;pajamas&rsquo;&hellip;" oninput="render()">
 <div class="filters" id="filters"></div>
 <p class="count" id="count"></p>
@@ -142,10 +143,10 @@ function startCheckout(btn){
  if(!name||!cents){toast('Sorry \u2014 that item can\u2019t be checked out yet.');return;}
  btn.disabled=true;
  const oldText=btn.textContent;btn.textContent='Opening checkout\u2026';
- fetch('/api/create-checkout-session',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,price_cents:cents,sku:sku})}).then(r=>r.json()).then(d=>{
+ fetch('/api/create-checkout-session',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,price_cents:cents,sku:sku,promo_code:(document.getElementById('promoCode')||{}).value||''})}).then(r=>r.json()).then(d=>{
   if(d&&d.url){window.location.href=d.url;return;}
   btn.disabled=false;btn.textContent=oldText;
-  toast('Checkout isn\u2019t ready yet \u2014 please try again in a moment.');
+  toast((d&&d.error)||'Checkout isn\u2019t ready yet \u2014 please try again in a moment.');
  }).catch(()=>{
   btn.disabled=false;btn.textContent=oldText;
   toast('Checkout isn\u2019t ready yet \u2014 please try again in a moment.');

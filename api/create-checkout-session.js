@@ -182,6 +182,24 @@ module.exports = async (req, res) => {
     return;
   }
 
+  // Referral discounts approved by Mercy 2026-12-17: FAMILY15 (son's
+  // referrals) / BRENDA15 (sister Brenda's referrals) = 15% off paid
+  // items. Validated on the server. NOTE: checkout still needs
+  // STRIPE_SECRET_KEY in Vercel before any of this can run live.
+  const promo = String(body.promo_code || "").trim().toUpperCase();
+  if (promo) {
+    if (promo !== "FAMILY15" && promo !== "BRENDA15") {
+      bad(res, 400, "That discount code was not recognized.");
+      return;
+    }
+    for (const li of lineItems) {
+      if (li.price_data.unit_amount > 0) {
+        li.price_data.unit_amount = Math.max(50, Math.round(li.price_data.unit_amount * 0.85));
+      }
+    }
+    sessionMeta = Object.assign({}, sessionMeta, { promo_code: promo, promo_percent_off: "15" });
+  }
+
   const key = process.env.STRIPE_SECRET_KEY;
   if (!key) {
     res.status(500).json({ error: "Checkout is not configured yet." });
